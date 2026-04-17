@@ -3,7 +3,7 @@
 # 🛡️ CyberOPS v5
 ### Hybrid AI Security Platform for SOC Analysts
 
-[![Version](https://img.shields.io/badge/version-5.0-00ff9d?style=flat-square)](https://github.com/lorot/cyberops-v5/releases)
+[![Version](https://img.shields.io/badge/version-5.0-00ff9d?style=flat-square)](https://github.com/nsemy/cyberops-v5/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 [![Docker](https://img.shields.io/badge/docker-ready-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com)
 [![React](https://img.shields.io/badge/react-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
@@ -141,7 +141,7 @@ CyberOPS v5 is a **portable, Docker-ready AI security platform** built for SOC a
 
 ```bash
 # 1. Clone
-git clone https://github.com/lorot/cyberops-v5.git
+git clone https://github.com/nsemy/cyberops-v5.git
 cd cyberops-v5
 
 # 2. Configure
@@ -158,7 +158,7 @@ docker compose up -d --build
 ### 💻 Local Development
 
 ```bash
-git clone https://github.com/lorot/cyberops-v5.git
+git clone https://github.com/nsemy/cyberops-v5.git
 cd cyberops-v5
 npm install
 cp .env.example .env && nano .env
@@ -271,7 +271,7 @@ npm -v     # → v9.x.x+
 
 ```bash
 # Clone and install
-git clone https://github.com/lorot/cyberops-v5.git
+git clone https://github.com/nsemy/cyberops-v5.git
 cd cyberops-v5
 npm install
 
