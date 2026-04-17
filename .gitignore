@@ -1,0 +1,35 @@
+# ── Secrets — NEVER commit ────────────────────────────
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets/
+
+# ── Node ──────────────────────────────────────────────
+node_modules/
+.npm/
+
+# ── Build output ──────────────────────────────────────
+dist/
+build/
+.vite/
+
+# ── OS files ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Editor ────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ── Generated reports ─────────────────────────────────
+*.report.md
+reports/
